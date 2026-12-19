@@ -1,0 +1,6 @@
+metric,before,after,difference
+Total records,68835,68835,0
+Total columns,49,49,0
+Exact duplicate occurrences,0,0,0
+Missing metadata cells,1300934,1300934,0
+Whitespace issues in candidate fields,0,0,0
